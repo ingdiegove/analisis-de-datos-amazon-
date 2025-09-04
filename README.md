@@ -1,97 +1,92 @@
-Análisis de Datos de Amazon Bestsellers 2025
-Descripción
-Este proyecto realiza un análisis exploratorio de los productos más vendidos de Amazon en 2025. El análisis incluye la limpieza y estandarización de precios en diferentes monedas, conversión a USD, y análisis comparativo de precios y calificaciones entre países.
+📊 Análisis de Datos de Amazon (2025)
 
-Estructura del Análisis
-1. Carga y Exploración Inicial de Datos
-Importación de librerías (pandas, numpy, matplotlib, seaborn, re)
+Este proyecto realiza un análisis exploratorio de datos de productos en Amazon en diferentes países. Se utilizan técnicas de limpieza, transformación y visualización de datos para obtener insights sobre precios, calificaciones, reseñas y categorías de productos.
 
-Carga del dataset Amazon_bestsellers_items_2025.csv
+🗂️ Dataset
 
-Exploración inicial:
+El dataset utilizado es Amazon_bestsellers_items_2025.csv, que contiene información de productos como:
 
-Dimensiones del dataset (999 productos, 12 columnas)
+Título del producto
 
-Primeras filas del dataset
+Categoría
 
-Información de tipos de datos y valores nulos
+País de venta
 
-Estadísticas descriptivas
+Precio (en distintas monedas y formatos)
 
-Valores únicos por columna
+Calificación (estrellas)
 
-2. Limpieza y Estandarización de Precios
-Función clean_price para:
+Número de reseñas
 
-Eliminar símbolos de moneda
+⚙️ Tecnologías utilizadas
 
-Reemplazar comas decimales
-
-Manejar formatos numéricos específicos (ej: formato indio)
-
-Conversión a USD usando tasas de cambio aproximadas:
-
-IN (Rupia india): 0.012
-
-US (Dólar estadounidense): 1.0
-
-CA (Dólar canadiense): 0.74
-
-AU (Dólar australiano): 0.67
-
-DE/Euro: 1.08
-
-FR/Euro: 1.08
-
-3. Análisis de Precios por País
-Boxplot de distribución de precios por país (excluyendo outliers >500 USD)
-
-Estadísticas descriptivas por país (media, mediana, conteo)
-
-4. Análisis de Calificaciones y Reseñas
-Distribución de calificaciones de productos (histograma con KDE)
-
-Relación entre calificaciones y número de reseñas (scatter plot)
-
-Top 10 productos mejor calificados (mínimo 100 reseñas)
-
-Hallazgos Principales
-Distribución de Precios:
-
-Gran variación en precios entre países
-
-México (MX) muestra los precios más altos en promedio
-
-India (IN) tiene los precios más bajos
-
-Calificaciones:
-
-Distribución aproximadamente normal
-
-La mayoría de productos tienen calificaciones entre 3.9 y 4.4 estrellas
-
-Relación positiva moderada entre calificaciones y número de reseñas
-
-Productos Mejor Calificados:
-
-Los 10 productos mejor calificados (≥100 reseñas) tienen calificaciones entre 4.7-5.0 estrellas
-
-Incluyen productos de software, seguridad y electrónicos
-
-Tecnologías Utilizadas
 Python 3
 
-Pandas para manipulación de datos
+Pandas → limpieza y manipulación de datos
 
-Matplotlib y Seaborn para visualizaciones
+NumPy → operaciones numéricas
 
-Expresiones regulares para limpieza de datos
+Matplotlib & Seaborn → visualización de datos
 
-Archivos
-Copia_de_analisis_amazon.ipynb: Notebook con el análisis completo
+Regex (re) → estandarización de precios
 
-Amazon_bestsellers_items_2025.csv: Dataset original (incluido en este repositorio)
+🔎 Análisis realizado
+1. Precios por país 💲
 
-Conclusiones
-El análisis demuestra la importancia de estandarizar formatos de precios y monedas para realizar comparaciones internacionales válidas. Los resultados muestran variaciones significativas en precios entre países, así como relaciones interesantes entre calificaciones y volumen de reseñas.
+Limpieza y estandarización de precios en múltiples formatos y monedas.
 
+Conversión de todos los precios a USD usando tasas de cambio aproximadas.
+
+Comparación de la distribución de precios por país mediante boxplots.
+
+Cálculo de precios promedio y mediana por país.
+
+2. Calificaciones y reseñas ⭐
+
+Distribución de las calificaciones de productos.
+
+Relación entre número de reseñas y calificación promedio.
+
+Identificación de los Top 10 productos mejor calificados (con al menos 100 reseñas).
+
+3. Categorías de productos 🏷️
+
+Agrupación de productos por categorías.
+
+Identificación de categorías más populares y su calidad promedio.
+
+Análisis conjunto de popularidad vs. satisfacción.
+
+📈 Valor analítico
+
+Este análisis permite:
+
+Detectar patrones de consumo según país.
+
+Identificar productos que destacan en calidad y popularidad.
+
+Observar diferencias de precios y calificaciones por región.
+
+Filtrar sesgos en productos con pocas reseñas.
+
+🚀 Ejecución
+
+Clonar este repositorio:
+
+git clone https://github.com/tuusuario/amazon-data-analysis.git
+cd amazon-data-analysis
+
+
+Instalar dependencias:
+
+pip install -r requirements.txt
+
+
+Abrir el notebook:
+
+jupyter notebook Copia_de_analisis_amazon.ipynb
+
+📌 Autor
+
+👤 Diego José Pérez Pulido
+📧 ingdiegove@gmail.com
